@@ -1,0 +1,15 @@
+{
+  "name": "kingdoms-of-the-desert-server",
+  "version": "0.9.0",
+  "description": "Authoritative 1v1 real-time multiplayer WebSocket backend for Kingdoms of the Desert",
+  "type": "module",
+  "main": "src/server.mjs",
+  "scripts": {
+    "start": "node src/server.mjs",
+    "test": "node --test test/server.test.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "PRIVATE"
+}
